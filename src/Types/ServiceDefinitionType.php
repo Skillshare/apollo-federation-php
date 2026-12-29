@@ -16,7 +16,7 @@ class ServiceDefinitionType extends ObjectType
 {
 
     /**
-     * @param Schema $schema - the schemas whose SDL should be printed.
+     * @param Schema $schema - the schema whose SDL should be printed.
      */
     public function __construct(Schema $schema)
     {

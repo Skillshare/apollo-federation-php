@@ -22,8 +22,8 @@ use Apollo\Federation\Types\ServiceDefinitionType;
  * A federated schema defines a self-contained GraphQL service that can be merged with
  * other services by the [Apollo Gateway](https://www.apollographql.com/docs/intro/platform/#gateway)
  * to produce a single schema clients can consume without being aware of the underlying
- * service structure. It and supports defining entity types which can be referenced by
- * other services and resolved by the gateway and annotate types and fields with specialized
+ * service structure. It supports defining entity types which can be referenced by
+ * other services and resolved by the gateway and annotating types and fields with specialized
  * directives to hint the gateway on how entity types and references should be resolved.
  *
  * Usage example:
