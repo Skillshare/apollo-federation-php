@@ -14,7 +14,7 @@ composer require skillshare/apollo-federation-php
 
 ### Entities
 
-An entity is an object type that you define canonically in one subgraph and can then reference and extend in other subgraphs. It can be defined via the `EntityObjectType` which takes the same configuration as the default `ObjectType` plus a `keyFields` and `__resolveReference` properties. 
+An entity is an object type that you define canonically in one subgraph and can then reference and extend in other subgraphs. It can be defined via the `EntityObjectType` which takes the same configuration as the default `ObjectType` plus the `keyFields` and `__resolveReference` properties. 
 
 ```php
 use Apollo\Federation\Types\EntityObjectType;
@@ -34,7 +34,7 @@ $userType = new EntityObjectType([
 ]);
 ```
 
-* `keyFields` — defines the entity's primary key, which consists of one or more of the type's. An entity's key cannot include fields that return a union or interface.
+* `keyFields` — defines the entity's primary key, which consists of one or more of the type's fields. An entity's key cannot include fields that return a union or interface.
 
 * `__resolveReference` — resolves the representation of the entity from the provided reference. Subgraphs use representations to reference entities from other subgraphs. A representation requires only an explicit __typename definition and values for the entity's primary key fields.
 
@@ -113,4 +113,4 @@ The config parameter for the `FederatedSchema` object is entirely compatible wit
 
 ## Disclaimer
 
-Documentation in this project include content quoted directly from the [Apollo official documentation](https://www.apollographql.com/docs) to reduce redundancy.
+Documentation in this project includes content quoted directly from the [Apollo official documentation](https://www.apollographql.com/docs) to reduce redundancy.

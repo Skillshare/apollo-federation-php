@@ -27,14 +27,14 @@ use array_key_exists;
  *       'fields' => [...]
  *     ]);
  *
- * Entity types can also set attributes to its fields to hint the gateway on how to resolve them.
+ * Entity types can also set attributes to their fields to hint the gateway on how to resolve them.
  *
  *     $userType = new Apollo\Federation\Types\EntityObjectType([
  *       'name' => 'User',
  *       'keyFields' => ['id', 'email'],
  *       'fields' => [
  *         'id' => [
- *           'type' => Types::int(),
+ *           'type' => Type::int(),
  *           'isExternal' => true,
  *         ]
  *       ]
